@@ -1,0 +1,16 @@
+{
+  "entity.betfiender.nutria_rosa": "Betfiender the Pink Otter",
+  "item.betfiender.golosina_pescado": "Fish Treat",
+  "item.betfiender.concha_rosa": "Pink Shell",
+  "item.betfiender.silbato_nutria": "Otter Whistle",
+  "item.betfiender.nutria_rosa_spawn_egg": "Pink Otter Spawn Egg",
+  "itemGroup.betfiender": "Betfiender",
+  "message.betfiender.silbato": "Otters answering: %s",
+  "subtitles.betfiender.ambient": "Otter squeaks",
+  "subtitles.betfiender.hurt": "Otter hurts",
+  "subtitles.betfiender.death": "Otter dies",
+  "subtitles.betfiender.sleep": "Otter snores",
+  "subtitles.betfiender.eat": "Otter eats",
+  "subtitles.betfiender.attack": "Otter bites",
+  "subtitles.betfiender.whistle": "Whistle blows"
+}

@@ -1,0 +1,16 @@
+{
+  "entity.betfiender.nutria_rosa": "Betfiender, la Nutria Rosa",
+  "item.betfiender.golosina_pescado": "Golosina de pescado",
+  "item.betfiender.concha_rosa": "Concha rosa",
+  "item.betfiender.silbato_nutria": "Silbato de nutria",
+  "item.betfiender.nutria_rosa_spawn_egg": "Huevo generador de Nutria Rosa",
+  "itemGroup.betfiender": "Betfiender",
+  "message.betfiender.silbato": "Nutrias que acuden: %s",
+  "subtitles.betfiender.ambient": "Nutria chilla",
+  "subtitles.betfiender.hurt": "Nutria herida",
+  "subtitles.betfiender.death": "Nutria muere",
+  "subtitles.betfiender.sleep": "Nutria ronca",
+  "subtitles.betfiender.eat": "Nutria come",
+  "subtitles.betfiender.attack": "Nutria muerde",
+  "subtitles.betfiender.whistle": "Suena el silbato"
+}

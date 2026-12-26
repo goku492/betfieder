@@ -1,0 +1,73 @@
+{
+  "entity.nutria_rosa.ambient": {
+    "subtitle": "subtitles.betfiender.ambient",
+    "sounds": [
+      {
+        "name": "betfiender:nutria/ambient1",
+        "volume": 0.8
+      },
+      {
+        "name": "betfiender:nutria/ambient2",
+        "volume": 0.8
+      },
+      {
+        "name": "betfiender:nutria/ambient3",
+        "volume": 0.8
+      }
+    ]
+  },
+  "entity.nutria_rosa.hurt": {
+    "subtitle": "subtitles.betfiender.hurt",
+    "sounds": [
+      {
+        "name": "betfiender:nutria/hurt",
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.nutria_rosa.death": {
+    "subtitle": "subtitles.betfiender.death",
+    "sounds": [
+      {
+        "name": "betfiender:nutria/death",
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.nutria_rosa.sleep": {
+    "subtitle": "subtitles.betfiender.sleep",
+    "sounds": [
+      {
+        "name": "betfiender:nutria/sleep",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.nutria_rosa.eat": {
+    "subtitle": "subtitles.betfiender.eat",
+    "sounds": [
+      {
+        "name": "betfiender:nutria/eat",
+        "volume": 1.0
+      }
+    ]
+  },
+  "entity.nutria_rosa.attack": {
+    "subtitle": "subtitles.betfiender.attack",
+    "sounds": [
+      {
+        "name": "betfiender:nutria/attack",
+        "volume": 1.0
+      }
+    ]
+  },
+  "item.silbato_nutria.use": {
+    "subtitle": "subtitles.betfiender.whistle",
+    "sounds": [
+      {
+        "name": "betfiender:nutria/whistle",
+        "volume": 1.0
+      }
+    ]
+  }
+}
